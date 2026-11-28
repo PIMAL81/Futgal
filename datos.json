@@ -3,7 +3,7 @@
   "zona": "Vigo · 1ª Fase",
   "cod_competicion": "26991813",
   "cod_temporada": "22",
-  "actualizado_en": "28/11 16:59",
+  "actualizado_en": "28/11 23:27",
   "grupos": [
     {
       "grupo": 1,
@@ -76,9 +76,9 @@
         },
         {
           "pos": 3,
-          "equipo": "SAN SALVADOR DE LOUREDO C.D. \"A\"",
+          "equipo": "COLEGIO HOGAR S.R. \"A\"",
           "pts": 16,
-          "pj": 3
+          "pj": 4
         }
       ],
       "estado": "ok"
@@ -220,15 +220,15 @@
       "top3": [
         {
           "pos": 1,
-          "equipo": "CLUB LOURO TAMEIGA \"A\"",
+          "equipo": "ED SALVATERRA \"A\"",
           "pts": 25,
-          "pj": 5
+          "pj": 4
         },
         {
           "pos": 2,
-          "equipo": "ED SALVATERRA \"A\"",
-          "pts": 22,
-          "pj": 3
+          "equipo": "CLUB LOURO TAMEIGA \"A\"",
+          "pts": 25,
+          "pj": 5
         },
         {
           "pos": 3,
