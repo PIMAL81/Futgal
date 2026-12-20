@@ -3,7 +3,7 @@
   "zona": "Vigo · 1ª Fase",
   "cod_competicion": "26991813",
   "cod_temporada": "22",
-  "actualizado_en": "20/12 14:05",
+  "actualizado_en": "20/12 18:53",
   "grupos": [
     {
       "grupo": 1,
@@ -269,27 +269,8 @@
       "grupo": 11,
       "cod_grupo": "28767370",
       "url_jornada": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codcompeticion=26991813&codgrupo=28767370&codtemporada=22",
-      "top3": [
-        {
-          "pos": 1,
-          "equipo": "GONDOMAR C.F.",
-          "pts": 27,
-          "pj": 5
-        },
-        {
-          "pos": 2,
-          "equipo": "SPORTING GUARDES \"B\"",
-          "pts": 21,
-          "pj": 5
-        },
-        {
-          "pos": 3,
-          "equipo": "TYDE F.C.",
-          "pts": 18,
-          "pj": 4
-        }
-      ],
-      "estado": "ok"
+      "top3": [],
+      "estado": "error: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codcompeticion=26991813&codgrupo=28767370&codtemporada=22\", waiting until \"domcontentloaded\"\n"
     }
   ]
 }
